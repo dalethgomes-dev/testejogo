@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>TesteJogo — Clique no Alvo</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>TesteJogo — Clique no Alvo</h1>
+      <div id="game">
+        <canvas id="canvas" width="800" height="450"></canvas>
+        <div id="hud">
+          <div>Placar: <span id="score">0</span></div>
+          <div>Tempo: <span id="time">30</span>s</div>
+        </div>
+        <div id="controls">
+          <button id="startBtn">Iniciar</button>
+          <button id="restartBtn" disabled>Reiniciar</button>
+        </div>
+      </div>
+      <p class="note">Objetivo: clique no círculo vermelho que aparece e se move. Divirta-se!</p>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>

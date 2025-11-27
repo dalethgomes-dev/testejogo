@@ -1,0 +1,17 @@
+:root{
+  --bg:#0f1724;
+  --card:#0b1220;
+  --accent:#ef4444;
+  --text:#e6eef8;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;background:linear-gradient(180deg,var(--bg),#071020);color:var(--text);display:flex;align-items:center;justify-content:center;min-height:100vh}
+main{width:900px;max-width:95%;padding:20px}
+h1{margin:0 0 12px;font-size:20px;text-align:center}
+#game{background:var(--card);padding:16px;border-radius:10px;box-shadow:0 6px 20px rgba(2,6,23,.6)}
+canvas{display:block;background:linear-gradient(180deg,#07202a,#04101a);border-radius:6px;width:100%;height:auto}
+#hud{display:flex;justify-content:space-between;margin-top:10px;font-weight:600}
+#controls{margin-top:10px;display:flex;gap:8px}
+button{background:var(--accent);border:0;padding:8px 12px;color:white;border-radius:6px;cursor:pointer}
+button:disabled{opacity:.5;cursor:not-allowed}
+.note{color:#99a3b2;margin-top:10px;text-align:center}
